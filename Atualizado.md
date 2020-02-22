@@ -1,0 +1,1 @@
+> Marcação de rodapé: Atualizado em 2020.
