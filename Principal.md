@@ -1,7 +1,7 @@
 [_protótipo não tendo nenhum efeito legal_]<br>
 ***
 
-**Welc**ome to the hello-world wiki!
+**Welcome to** the hello-world wiki!
 <br>Bem-vindo, a primeira página de apresentação da hello-world;
 
 **1. Termo**
